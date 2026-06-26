@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large data files
+*.json.bak
+fund_list.json
+*_净值业绩规模.json
+*_季度持仓.json
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Windows
+*.bat
+*.cmd
+
+# Cache
+cache/
+
+# Sensitive files
+.env
+*.lock
+gateway.pid
+gateway.lock
+gateway_state.json
+processes.json

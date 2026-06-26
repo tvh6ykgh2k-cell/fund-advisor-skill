@@ -1,0 +1,110 @@
+{
+  "threshold": 5.0,
+  "holdings": {
+    "025208": {
+      "code": "025208",
+      "name": "永赢先锋半导体智选混合发起A",
+      "buy_date": "2026-06-26",
+      "buy_nav": 3.2092,
+      "shares": 0,
+      "latest_nav": 3.2092,
+      "target_price": 0,
+      "stop_loss": 0,
+      "sector": "半导体",
+      "amount": 200,
+      "daily_invest": false
+    },
+    "018327": {
+      "code": "018327",
+      "name": "华夏全球科技先锋混合(QDII)",
+      "buy_date": "2026-06-26",
+      "buy_nav": 0,
+      "shares": 0,
+      "latest_nav": 0,
+      "target_price": 0,
+      "stop_loss": 0,
+      "sector": "海外科技",
+      "amount": 100,
+      "daily_invest": false
+    },
+    "008054": {
+      "code": "008054",
+      "name": "财通集成电路产业混合A",
+      "buy_date": "2026-06-26",
+      "buy_nav": 0,
+      "shares": 0,
+      "latest_nav": 0,
+      "target_price": 0,
+      "stop_loss": 0,
+      "sector": "PCB",
+      "amount": 10,
+      "daily_invest": true,
+      "daily_amount": 10
+    },
+    "000827": {
+      "code": "000827",
+      "name": "国富亚洲机会股票(QDII)",
+      "buy_date": "2026-06-26",
+      "buy_nav": 0,
+      "shares": 0,
+      "latest_nav": 0,
+      "target_price": 0,
+      "stop_loss": 0,
+      "sector": "亚太",
+      "amount": 10,
+      "daily_invest": true,
+      "daily_amount": 10
+    },
+    "000414": {
+      "code": "000414",
+      "name": "嘉实美国成长股票(QDII)",
+      "buy_date": "2026-06-26",
+      "buy_nav": 0,
+      "shares": 0,
+      "latest_nav": 0,
+      "target_price": 0,
+      "stop_loss": 0,
+      "sector": "美国成长",
+      "amount": 10,
+      "daily_invest": true,
+      "daily_amount": 10
+    },
+    "001513": {
+      "code": "001513",
+      "name": "易方达信息产业混合",
+      "buy_date": "2026-06-26",
+      "buy_nav": 0,
+      "shares": 0,
+      "latest_nav": 0,
+      "target_price": 0,
+      "stop_loss": 0,
+      "sector": "大科技",
+      "amount": 10,
+      "daily_invest": true,
+      "daily_amount": 10
+    },
+    "012920": {
+      "code": "012920",
+      "name": "易方达全球成长精选混合(QDII)",
+      "buy_date": "2026-06-26",
+      "buy_nav": 0,
+      "shares": 0,
+      "latest_nav": 0,
+      "target_price": 0,
+      "stop_loss": 0,
+      "sector": "海外基金",
+      "amount": 10,
+      "daily_invest": true,
+      "daily_amount": 10
+    }
+  },
+  "sector_map": {
+    "025208": "半导体",
+    "018327": "海外科技",
+    "008054": "PCB",
+    "000827": "亚太",
+    "000414": "美国成长",
+    "001513": "大科技",
+    "012920": "海外基金"
+  }
+}
